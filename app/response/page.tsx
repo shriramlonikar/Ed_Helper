@@ -12,7 +12,7 @@ const ResponsePage = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-zinc-900 text-zinc-100 p-8">
+    <div className="min-h-screen bg-zinc-900 text-zinc-100 p-4 sm:p-8">
       <h1 className="text-amber-400 text-3xl font-bold mb-6">
         AI Generated Response
       </h1>

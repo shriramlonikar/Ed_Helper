@@ -51,10 +51,10 @@ const HistoryPage = () => {
     }
 
   return (
-    <div className="min-h-screen bg-zinc-900 text-zinc-100 p-8">
+    <div className="min-h-screen bg-zinc-900 text-zinc-100 p-4 sm:p-8">
 
       {/* Header with Delete Button */}
-      <div className="flex justify-between items-center mb-6">
+      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
         <h1 className="text-amber-400 text-3xl font-bold">
           Your AI History
         </h1>

@@ -96,12 +96,12 @@ const PdfIpPage = () => {
       </div>
 
       {/* Main Card */}
-      <div className="bg-zinc-700/80 backdrop-blur-md border border-zinc-600 rounded-2xl shadow-xl p-8 w-[750px]">
+      <div className="bg-zinc-700/80 backdrop-blur-md border border-zinc-600 rounded-2xl shadow-xl p-4 sm:p-8 w-full max-w-4xl mx-4">
         <h1 className="text-amber-400 font-bold text-3xl text-center mb-8">
           Upload Study Material
         </h1>
 
-        <form onSubmit={handleSubmit} className="grid grid-cols-2 gap-6">
+        <form onSubmit={handleSubmit} className="grid grid-cols-1 sm:grid-cols-2 gap-6">
 
           {/* Theory PDFs Card */}
           <div className="bg-zinc-800 border border-zinc-600 rounded-xl p-5 flex flex-col items-center">
@@ -142,7 +142,7 @@ const PdfIpPage = () => {
           </div>
 
           {/* Submit button full width */}
-          <div className="col-span-2 flex flex-col items-center mt-4">
+          <div className="col-span-1 sm:col-span-2 flex flex-col items-center mt-4">
             <button
               type="submit"
               disabled={loading}

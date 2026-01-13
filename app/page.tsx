@@ -12,7 +12,7 @@ export default function HomePage() {
         Welcome to ED Helper
       </h1>
 
-      <div className="flex gap-6">
+      <div className="flex flex-col sm:flex-row gap-6">
 
         {/* Sign Up Button */}
         <button
